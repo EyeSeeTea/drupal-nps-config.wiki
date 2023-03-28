@@ -26,7 +26,7 @@ To create the substance records from the CSV we are using Feeds module (https://
 ### Editing Records
 
 You can access a list of all the records at https://ecddrepository.org/en/admin/content?title=&type=substance_record&status=All&langcode=All
-To further edit any substance record, you can just click "edit" on the record you wish to edit. *Important*: these changes will be overridden when uploading a new "substances.csv" file (*to discuss*)
+To further edit any substance record, you can just click "edit" on the record you wish to edit. **Important**: these changes will be overridden when uploading a new "substances.csv" file (*to discuss*)
 
 ## Search 
 
@@ -38,3 +38,5 @@ We are using the module "search api attachments" and then the display it is conf
 ## FAQs
 
 ## Feedback Form
+
+During beta testing, users can fill in this form (https://docs.google.com/forms/d/e/1FAIpQLScVlKDzNHBzVByw29Vu5BsVx5fjoNZmdNs8E9Sa3xODT7IBfQ/viewform?vc=0&c=0&w=1&flr=0) to help us with their feedback.
